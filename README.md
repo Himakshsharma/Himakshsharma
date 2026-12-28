@@ -38,7 +38,7 @@ Flags risky purchase orders and forecasts material demand for a plant running SA
 Cuts the silent parts out of talking-head videos and shows every cut before you download the result.<br>
 *FastAPI, Whisper, FFmpeg, React, TypeScript*
 
-Earlier work: [Automated Price Tracker](https://github.com/Himakshsharma/Automated-price-tracker) and [ClipSmart](https://github.com/Himakshsharma/Clip-smart), an earlier command-line take on the same problem as SPLICE.
+Earlier work: [Automated Price Tracker](https://github.com/Himakshsharma/Automated-price-tracker) and [ClipSmart](https://github.com/Himakshsharma/Clip-smart), an earlier take on the same problem as SPLICE.
 
 The demos run on free hosting and can take a minute to wake up.
 
