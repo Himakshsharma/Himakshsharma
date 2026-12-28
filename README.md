@@ -1,25 +1,51 @@
-# Hi, I'm Himaksh Sharma 👋
+# Himaksh Sharma
 
-I build full-stack applications that put machine learning to practical use: speech, computer vision and retrieval, wrapped in products people can actually use.
+Final-year B.Tech CSE (AI/ML) student at SRM Institute of Science and Technology, Ghaziabad. I work mostly in Python, on machine learning, computer vision and the backend systems around them.
 
-- 🔭 Building tools for accessibility, legal education and content creation
-- 🧠 Interested in applied ML, retrieval-augmented generation and real-time web apps
-- 📫 Reach me at **himaksh009@gmail.com**
+Contact: [himaksh009@gmail.com](mailto:himaksh009@gmail.com)
 
-## Featured projects
+## Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Arogya](https://github.com/Himakshsharma/AROGYA)** | Two-way Indian Sign Language assistant for doctor–patient conversations. A 3D avatar signs the doctor's words; the patient replies by signing to the camera, tapping symptoms or marking pain on a body map. | FastAPI · WebSockets · React · Three.js · MediaPipe · DTW · Whisper |
-| **[LAWTRACE](https://github.com/Himakshsharma/LAWTRACE)** · [live](https://lawtrace.streamlit.app) | Legal study assistant for Indian law. Answers questions in English or Hindi and cites the exact section for each answer. Includes an IPC→BNS converter and a contract clause checker. Hit@5 98% on a 56-question eval set. | Python · hybrid BM25 + semantic search · RRF reranking · Gemini · Streamlit |
-| **[SPLICE](https://github.com/Himakshsharma/splice)** · [live](https://splice-chi.vercel.app) | Automatic jump-cut editor for talking-head videos. Transcribes with Whisper, detects silence from audio energy and renders a clean MP4 from an inspectable edit list. | FastAPI · NumPy · MoviePy/FFmpeg · React · TypeScript · Three.js |
-| **[Automated Price Tracker](https://github.com/Himakshsharma/Automated-price-tracker)** | Background service that tracks e-commerce prices and alerts by email or Discord when they drop below a target. | Python · BeautifulSoup · SQLite · SMTP · Discord webhooks |
-| **[ClipSmart](https://github.com/Himakshsharma/Clip-smart)** | CLI and Streamlit app that removes pauses and filler words from recordings. | Python · Whisper · MoviePy · Streamlit |
+**1. [PayRekha](https://github.com/Himakshsharma/payrekha)** ([demo](https://payrekha.streamlit.app))<br>
+A payment guard for AI shopping agents. The agent can only propose a payment; fixed rules allow it, block it or ask the user. In a simulated benchmark of 45 attacks, 44 took money without the guard and 3 with it.<br>
+*Python, FastAPI, PostgreSQL, Redis, React*
 
-## Tech I work with
+**2. [Stillspin](https://github.com/Himakshsharma/stillspin)** ([demo](https://stillspin.streamlit.app))<br>
+Measures the speed and vibration of a fan or motor from a phone video, and says "Not sure" when the clip cannot settle it. Tested on generated clips so far; tests on real machines with a tachometer are next.<br>
+*Python, OpenCV, SciPy, Streamlit*
 
-**Languages:** Python · TypeScript · JavaScript · SQL
-**Backend:** FastAPI · WebSockets · SQLite · REST APIs
-**Frontend:** React · Vite · Tailwind CSS · Three.js
-**ML / AI:** Whisper · MediaPipe · ONNX · scikit-learn · NumPy · retrieval-augmented generation
-**Tooling:** Docker · GitHub Actions · pytest · Vitest · Playwright · Vercel · Render · Hugging Face Spaces
+**3. [Arrivo](https://github.com/Himakshsharma/ARRIVO)** ([demo](https://arrivo-eta.streamlit.app))<br>
+Final-year team project. Predicts a truck shipment's arrival time and delay risk at dispatch, with the main reasons. On synthetic test data the average ETA error is 3.7 hours, against 5.1 for the planner's estimate.<br>
+*Python, scikit-learn, SHAP, FastAPI, Streamlit*
+
+**4. [Deadbolt](https://github.com/Himakshsharma/deadbolt)**<br>
+Compares four ways of handling a flash sale in PostgreSQL, from a naive version that oversells to micro-batching. Batching had about 9 times the throughput of row locking in my benchmark.<br>
+*Python, asyncio, asyncpg, FastAPI, PostgreSQL*
+
+**5. [LAWTRACE](https://github.com/Himakshsharma/LAWTRACE)** ([demo](https://lawtrace.streamlit.app))<br>
+Answers questions on Indian law in English or Hindi and cites the section used. It ranked the right section first for 49 of the 51 answerable questions in my development set.<br>
+*Python, BM25, semantic search, Gemini, Streamlit*
+
+**6. [Arogya](https://github.com/Himakshsharma/Arogya)** ([demo](https://arogya-rgjh.onrender.com))<br>
+Helps a doctor and a deaf patient talk. A 3D avatar signs the doctor's words in Indian Sign Language, and the patient replies by signing, tapping symptoms or typing.<br>
+*FastAPI, WebSockets, React, Three.js, MediaPipe*
+
+**7. [SupplySight](https://github.com/Himakshsharma/supplysight)** ([demo](https://supplysight.streamlit.app))<br>
+Flags risky purchase orders and forecasts material demand for a plant running SAP MM/PP. All data is synthetic.<br>
+*Python, scikit-learn, FastAPI, Streamlit*
+
+**8. [SPLICE](https://github.com/Himakshsharma/splice)** ([demo](https://splice-chi.vercel.app))<br>
+Cuts the silent parts out of talking-head videos and shows every cut before you download the result.<br>
+*FastAPI, Whisper, FFmpeg, React, TypeScript*
+
+Earlier work: [Automated Price Tracker](https://github.com/Himakshsharma/Automated-price-tracker) and [ClipSmart](https://github.com/Himakshsharma/Clip-smart), an earlier command-line take on the same problem as SPLICE.
+
+The demos run on free hosting and can take a minute to wake up.
+
+## Tools I use
+
+- **Languages:** Python, SQL, TypeScript, JavaScript
+- **Machine learning:** scikit-learn, OpenCV, MediaPipe, Whisper, SHAP
+- **Backend:** FastAPI, PostgreSQL, Redis, WebSockets
+- **Frontend:** React, Three.js, Streamlit
+- **Testing and deployment:** pytest, Docker, GitHub Actions
